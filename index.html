@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inmobiliaria Impulso - Propiedades en Venta y Alquiler</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Fuentes -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Iconos -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark" id="site-nav">
+        <div class="container d-flex align-items-center">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <div class="brand-logo" aria-hidden="true"></div>
+                <span class="brand-name">Inmobiliaria Impulso</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#propiedades">Propiedades</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                </ul>
+                <div class="ms-lg-3 mt-3 mt-lg-0 d-flex gap-2">
+                    <a href="https://wa.me/59898925259?text=Hola,%20quiero%20una%20consulta%20gratuita%20para%20mi%20negocio" class="btn btn-outline-light" target="_blank">
+                        <i class="bi bi-whatsapp"></i> WhatsApp
+                    </a>
+                    <a href="https://www.instagram.com/tuimpulsodigital.uy/" class="btn btn-outline-light" target="_blank">
+                        <i class="bi bi-instagram"></i> Instagram
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section mb-5">
+        <div class="container">
+            <div class="row align-items-center py-5">
+                <div class="col-12 col-lg-6 text-center text-lg-start">
+                    <h1 class="display-4 mb-3">Encuentra tu hogar ideal</h1>
+                    <p class="lead text-muted mb-4">Descubre las mejores propiedades en venta y alquiler</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="row align-items-end" id="propiedades">
+            <div class="col-12 col-md-8">
+                <h2 class="mb-2">Nuestras Propiedades</h2>
+                <p class="text-muted mb-4">Propiedades destacadas en nuestra cartera</p>
+            </div>
+            <div class="col-12 col-md-4 text-md-end mb-3">
+                <small class="text-muted">Pagina creada por Impulso Digital</small>
+            </div>
+        </div>
+        <div id="productos" class="row g-4">
+            <!-- Los productos se cargarán aquí dinámicamente -->
+        </div>
+    </div>
+
+    <section id="contacto" class="py-5 bg-light">
+        <div class="container">
+            <div class="row justify-content-center text-center">
+                <div class="col-md-8">
+                    <h2 class="mb-4">¿Interesado en alguna propiedad?</h2>
+                    <p class="lead mb-4">Contáctanos por WhatsApp o síguenos en Instagram para más novedades</p>
+                    <div class="d-flex justify-content-center gap-3">
+                        <a href="https://wa.me/59898925259?text=Hola,%20quiero%20una%20consulta%20gratuita%20para%20mi%20negocio" 
+                           class="btn btn-success btn-lg" target="_blank">
+                            <i class="bi bi-whatsapp"></i> Contactar por WhatsApp
+                        </a>
+                        <a href="https://www.instagram.com/tuimpulsodigital.uy/" 
+                           class="btn btn-dark btn-lg" target="_blank">
+                            <i class="bi bi-instagram"></i> Seguir en Instagram
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="mt-5 py-4 text-center site-footer">
+        <div class="container">
+            <div class="social-links mb-4">
+                <a href="https://wa.me/59898925259?text=Hola,%20quiero%20una%20consulta%20gratuita%20para%20mi%20negocio" class="social-link" target="_blank">
+                    <i class="bi bi-whatsapp"></i>
+                </a>
+                <a href="https://www.instagram.com/tuimpulsodigital.uy/" class="social-link" target="_blank">
+                    <i class="bi bi-instagram"></i>
+                </a>
+            </div>
+            <small class="text-muted d-block mb-2">© <span id="year"></span> Inmobiliaria Impulso — Desarrollado por</small>
+            <a href="https://www.impulsodigitaluy.com" target="_blank" class="footer-brand">Impulso Digital</a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="app.js"></script>
+    <script>
+        // pequeño script para año en footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

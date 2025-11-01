@@ -1,0 +1,13 @@
+{
+    "vendorUrl": "https://listado.mercadolibre.com.uy/vendedor/TU-VENDEDOR",
+    "updateInterval": 3600000,
+    "selectors": {
+        "product": ".ui-search-layout__item",
+        "title": "h2",
+        "price": ".andes-money-amount__fraction",
+        "link": "a",
+        "image": "img"
+    },
+    "currency": "USD",
+    "defaultCondition": "new"
+}

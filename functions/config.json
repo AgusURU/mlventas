@@ -1,0 +1,12 @@
+{
+    "vendorUrl": "https://listado.mercadolibre.com.uy/tienda/kaplan/listado/inmuebles/#client=HOME&component_id=menu_corridors&component=menu_corridors&label=Inmuebles&tracking_id=b460695d-3811-485e-a4aa-587207b638c1&global_position=1",
+    "selectors": {
+        "product": ".ui-search-layout__item",
+        "title": "h2",
+        "price": ".andes-money-amount__fraction",
+        "link": "a",
+        "image": "img"
+    },
+    "currency": "USD",
+    "defaultCondition": "new"
+}

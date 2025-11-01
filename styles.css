@@ -1,0 +1,228 @@
+:root{
+    --bg: #ffffff;
+    --text: #1f2937;
+    --muted: #6b7280;
+    --primary: #2c3e50; /* azul oscuro elegante */
+    --secondary: #d4af37; /* dorado */
+    --accent: #34495e; /* precio */
+    --card-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+    --radius: 12px;
+    --max-img-height: 280px;
+    --heading-font: 'Playfair Display', serif;
+    --body-font: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+/* Body tweaks */
+body{
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--body-font);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--heading-font);
+}
+
+#site-nav {
+    background-color: var(--primary);
+    padding: 1rem 0;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+    color: rgba(255,255,255,0.9);
+    font-weight: 500;
+}
+
+.brand-logo{
+    width: 40px;
+    height: 40px;
+    background: var(--secondary);
+    border-radius: 50%;
+    margin-right: 12px;
+    position: relative;
+}
+
+.brand-name{
+    font-family: var(--heading-font);
+    font-weight: 600;
+    color: white;
+    font-size: 1.4rem;
+}
+
+.nav-subtitle{font-size:0.9rem}
+
+.site-footer{
+    background: var(--primary);
+    color: white;
+    padding: 2rem 0;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.social-link {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255,255,255,0.1);
+    color: white;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+
+.social-link:hover {
+    background: var(--secondary);
+    color: white;
+    transform: translateY(-3px);
+}
+
+.footer-brand {
+    color: var(--secondary);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.footer-brand:hover {
+    color: white;
+}
+
+#contacto {
+    background: linear-gradient(rgba(44, 62, 80, 0.97), rgba(44, 62, 80, 0.97)),
+                url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3');
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+#contacto h2 {
+    color: white;
+}
+
+#contacto .lead {
+    color: rgba(255,255,255,0.9);
+}
+
+.btn-success {
+    background-color: #25D366;
+    border-color: #25D366;
+}
+
+.btn-success:hover {
+    background-color: #128C7E;
+    border-color: #128C7E;
+}
+
+.hero-section {
+    background: linear-gradient(rgba(44, 62, 80, 0.85), rgba(44, 62, 80, 0.95)),
+                url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 6rem 0;
+    margin-top: -1px;
+}
+
+.hero-section h1 {
+    font-family: var(--heading-font);
+    font-weight: 600;
+}
+
+.hero-section .lead {
+    color: rgba(255,255,255,0.9) !important;
+}
+
+.card{
+    border: none;
+    border-radius: var(--radius);
+    transition: transform .18s ease, box-shadow .18s ease;
+    height: 100%;
+    box-shadow: var(--card-shadow);
+    overflow: hidden;
+}
+
+.card:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 14px 40px rgba(15,23,42,0.12)
+}
+
+.card-img-top{
+    height: var(--max-img-height);
+    object-fit: cover;
+    background: linear-gradient(180deg, #f8fafc 0%, #fff 100%);
+}
+
+.card-body{
+    display: flex;
+    flex-direction: column;
+    padding: 1.5rem;
+}
+
+.property-details {
+    display: flex;
+    gap: 1rem;
+    margin: 1rem 0;
+    color: var(--muted);
+}
+
+.property-detail {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.price-row{
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    margin-bottom: 1rem;
+}
+
+.card-text.price{
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--accent);
+    margin: 0;
+    font-family: var(--heading-font);
+}
+
+.badge-condition{
+    font-size: .75rem;
+    padding: .35rem .75rem;
+    border-radius: 999px;
+    background: var(--secondary);
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.btn-mercadolibre{
+    background: var(--primary);
+    color: white;
+    margin-top: auto;
+    border-radius: 8px;
+    padding: 0.75rem 1.5rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.btn-mercadolibre:hover{
+    background: var(--accent);
+    color: white;
+}
+
+/* small screens: make grid tighter */
+@media (max-width:576px){
+    .card-img-top{height:160px}
+}
+
+/* helper for empty state */
+.empty-state{padding:3rem 1rem;background:#fff;border-radius:10px;border:1px dashed #e6e6e6;text-align:center}
+
+.muted-small{color:var(--muted);font-size:.9rem}
